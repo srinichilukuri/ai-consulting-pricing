@@ -51,6 +51,15 @@
   .illus tr.total td { font-weight: 700; color: var(--navy); border-top: 2px solid var(--navy); }
   .illus tr.total td:first-child { color: var(--navy); }
 
+  h3 { font-family: var(--serif); font-weight: normal; font-size: 21px; line-height: 1.35; color: var(--navy); margin: 30px 0 10px; break-after: avoid; page-break-after: avoid; }
+  .models { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+  .models th, .models td { padding: 11px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  .models thead th { background: var(--navy); color: #fff; font-weight: 600; }
+  .models td:first-child { font-weight: 700; color: var(--navy); width: 20%; }
+  .models tbody tr:nth-child(even) td { background: var(--tint); }
+  .models tr { break-inside: avoid; page-break-inside: avoid; }
+  @media print { .models { font-size: 8.8pt; } .models th, .models td { padding: 6px 8px; } h3 { font-size: 13pt; margin-top: 20px; } }
+
   .questions { background: var(--tint); padding: 26px 30px 12px; margin: 14px 0 22px; break-inside: avoid; page-break-inside: avoid; }
   .questions-title { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--navy); margin: 0 0 12px; }
   .questions ol { margin-bottom: 8px; }
@@ -85,13 +94,13 @@
   <p class="kicker">The future of professional services</p>
   <h1>From Hours to Outcomes: How AI Is Reshaping the Way Consulting Is Priced</h1>
   <p class="dek">As AI changes how professional work gets done, the billable hour is giving way to pricing models built around results.</p>
-  <div class="meta">Article &nbsp;|&nbsp; 6-minute read</div>
+  <div class="meta">Article &nbsp;|&nbsp; 8-minute read</div>
 
   <p class="lead">For most of its history, professional services has measured value in time. Clients bought a team's hours, and a rate card set what those hours cost. The model was simple, easy to audit and well suited to work where effort and output rose together.</p>
 
   <p>Generative AI is changing that relationship. When research, analysis, drafting and synthesis take a fraction of the time they used to, the hours spent no longer reflect the value delivered. Leaders now need to decide how value should be defined, measured and shared.</p>
 
-  <p>The shift is happening in five areas.</p>
+  <p>The shift is happening in six areas.</p>
 
   <h2>1. What clients buy: from effort to outcomes</h2>
   <p>Consulting pricing is moving along a spectrum, and each step ties fees more closely to results.</p>
@@ -147,6 +156,43 @@
   <p><strong>A larger addressable market.</strong> Large firms have historically focused their limited senior capacity on the largest clients and the biggest opportunities. Many mid-sized and smaller organizations went unserved. Their problems were no less important, but the economics of a traditional engagement did not work for either side. AI changes those economics. Smaller, AI-enabled teams can deliver high-quality work at price points that fit mid-market budgets, often as fixed-fee offerings or subscriptions. Segments that were once uneconomic to serve become a meaningful new source of growth.</p>
   <p>Taken together, these shifts suggest that AI need not shrink the consulting market. It can expand it: clients realize more value, sooner, and firms serve more of them with the same talent base.</p>
 
+  <h2>6. The software side: how enterprise platforms are pricing AI</h2>
+  <p>The pricing shift is not limited to professional services. The enterprise software that clients run their businesses on, including the large ERP platforms, is going through the same change. It affects what clients budget for and what advisors need to help them plan.</p>
+  <p>Traditional software was priced per user for two reasons. Value came from people using it, and the cost of serving each customer was largely fixed. AI changes both. Early AI features assisted users, so per-user pricing still made sense. Now AI agents increasingly carry out work themselves: processing invoices, closing purchase orders, running a financial close overnight. Value tracks how much work the AI performs, not how many people have access. And every AI action uses computing power, so the vendor's cost rises and falls with use. Pricing is following value and cost, and both now scale with usage.</p>
+  <p>Vendors are still refining their models, and several have revised their AI pricing more than once. A common pattern is emerging, though, built from the seven building blocks below.</p>
+
+  <div class="exhibit">
+    <p class="exhibit-label">Exhibit 3: Seven building blocks of AI pricing in enterprise software</p>
+    <table class="models">
+      <thead><tr><th>Model</th><th>How it works</th><th>What it means for an ERP client</th></tr></thead>
+      <tbody>
+        <tr><td>Included baseline AI</td><td>Everyday AI, such as assistants and embedded recommendations, comes with the core subscription at no extra charge.</td><td>Basic AI becomes a standard expectation, like search. Clients should not pay separately for it.</td></tr>
+        <tr><td>Prepaid credit pool</td><td>The client buys a pool of credits up front and spends them across many AI capabilities. Trial allotments let clients try before they commit.</td><td>One budget line and flexibility between use cases. Unused credits can expire, so adoption has to be planned.</td></tr>
+        <tr><td>Pay per action</td><td>Each task an agent executes uses credits. Complex reasoning costs more than routine, structured tasks.</td><td>Cost follows the work done. Routine automation is inexpensive, and advanced analysis is priced higher.</td></tr>
+        <tr><td>Pay per record or request</td><td>Non-agent features are billed per document processed, record indexed or request made. For example, loading data may be charged while querying it is free.</td><td>Cost scales with business volume, not with how many people use the feature.</td></tr>
+        <tr><td>Free to build, pay to run</td><td>Designing and testing custom agents is free. Charges begin when they run in production, often after a promotional free period.</td><td>Low-risk experimentation, but the budget for production use has to be ready before pilots scale.</td></tr>
+        <tr><td>Seat-based exception</td><td>Per-user fees remain only where value is tied to an individual's productivity, such as a tool for consultants or developers.</td><td>Seats shrink to a few role-specific tools. Most AI is no longer priced per head.</td></tr>
+        <tr><td>Outcome-based (emerging)</td><td>The client pays for a business result, such as support tickets resolved without human involvement.</td><td>Still early, because it needs standard, agreed ways to measure outcomes.</td></tr>
+      </tbody>
+    </table>
+    <p class="exhibit-note">Illustrative summary of common patterns across enterprise software vendors. Terms vary by vendor and contract.</p>
+  </div>
+
+  <h3>What this means for clients that own an ERP platform</h3>
+  <ul>
+    <li><strong>Sizing starts from business volume, not headcount.</strong> Two companies with the same number of users can generate very different AI workloads. The useful question is how much work agents will perform: invoices, purchase orders, contracts, sourcing events. Clients already have these numbers, which makes estimates credible from the start and easy to refine.</li>
+    <li><strong>Budgeting moves from fixed to variable.</strong> A mix of committed credits and usage-based charges has to be forecast, tracked and steered, ideally by department or cost center. Expect a finance discipline for AI consumption to emerge, similar to cloud cost management.</li>
+    <li><strong>Value has to be measured, not assumed.</strong> When spend follows usage, finance leaders will ask what each unit of consumption returns. Linking usage to process results such as cycle time, touchless rates and error reduction turns a cost line into a business case.</li>
+    <li><strong>Existing contracts deserve a review.</strong> As vendors retire per-user AI packages and fold baseline AI into subscriptions, renewals are the natural point to re-baseline what is included, what is metered and which legacy terms still apply.</li>
+    <li><strong>Autonomy needs boundaries.</strong> Cost and risk both scale with execution. Agents should act within each user's authorizations, high-impact actions should require human approval, and every action should be logged.</li>
+  </ul>
+
+  <h3>What this means for consulting and implementation firms</h3>
+  <p>For firms that implement and advise on these platforms, the role shifts from deploying software to helping clients realize value from it. Sizing consumption from transaction volumes, setting up consumption governance, building custom agents and driving adoption all become part of the job. Because the vendor's revenue and the client's bill both grow with usage, the advisor who makes sure usage turns into measurable outcomes earns lasting trust.</p>
+  <p>The firm's own pricing can follow the same logic. A managed service priced per transaction processed, rather than per person assigned, mirrors how the software underneath is now priced.</p>
+
+  <p class="pullquote">In the AI era, both software and services are priced on the work done, not on the number of people involved.</p>
+
   <h2>What this asks of firms</h2>
   <ul>
     <li><strong>Precise scoping.</strong> Pricing an outcome well depends on understanding the work in detail: its parts, its risks, and the mix of human and AI effort it requires.</li>
@@ -162,6 +208,8 @@
       <li>Do we understand the full cost to deliver each engagement, including AI consumption?</li>
       <li>How do we measure, and show clients, the value of earlier and better results?</li>
       <li>Which client segments do we underserve today that AI-enabled offerings would let us serve well?</li>
+      <li>Do we know how many transactions our core processes handle each year, and which are candidates for AI agents?</li>
+      <li>Who will own our AI consumption budget and track the return on it?</li>
       <li>How should our talent model change as routine work shifts to AI?</li>
       <li>How do we explain this change to clients in a way that strengthens trust?</li>
     </ol>
