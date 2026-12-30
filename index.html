@@ -60,6 +60,25 @@
   .models tr { break-inside: avoid; page-break-inside: avoid; }
   @media print { .models { font-size: 8.8pt; } .models th, .models td { padding: 6px 8px; } h3 { font-size: 13pt; margin-top: 20px; } }
 
+  .panels { display: flex; gap: 20px; flex-wrap: wrap; }
+  .panel { flex: 1 1 300px; background: var(--tint); padding: 18px 20px; }
+  .panel-title { font-size: 13px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--navy); margin: 0 0 14px; }
+  .bar-row { display: flex; align-items: center; margin-bottom: 10px; font-size: 15px; }
+  .bar-label { width: 118px; flex: none; color: var(--muted); }
+  .bar-track { flex: 1; display: block; }
+  .bar { display: block; height: 22px; background: var(--blue); }
+  .bar-val { width: 44px; text-align: right; font-weight: 700; color: var(--navy); flex: none; }
+  .stat-row { display: flex; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+  .stat-num { font-family: var(--serif); font-size: 34px; line-height: 1.1; color: var(--blue); min-width: 96px; }
+  .stat-text { font-size: 15px; line-height: 1.4; }
+  .ladder { display: flex; }
+  .step { flex: 1; padding: 16px 14px; color: #fff; font-size: 14px; line-height: 1.45; }
+  .step strong { display: block; font-family: var(--serif); font-weight: normal; font-size: 18px; color: #fff; margin-bottom: 4px; }
+  .s1 { background: #7C93AB; } .s2 { background: #4F7FD6; } .s3 { background: #2251FF; } .s4 { background: #051C2C; }
+  .ladder-axis { display: flex; justify-content: space-between; font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 8px; }
+  @media (max-width: 640px) { .ladder { flex-direction: column; } }
+  @media print { .stat-num { font-size: 20pt; min-width: 70px; } .bar-row, .stat-text { font-size: 9.5pt; } .bar { height: 14px; } .panel { padding: 12px 14px; } .step { font-size: 9pt; padding: 10px 10px; } .step strong { font-size: 11.5pt; } .ladder-axis { font-size: 8.5pt; } .panel-title { font-size: 8.5pt; } }
+
   .questions { background: var(--tint); padding: 26px 30px 12px; margin: 14px 0 22px; break-inside: avoid; page-break-inside: avoid; }
   .questions-title { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--navy); margin: 0 0 12px; }
   .questions ol { margin-bottom: 8px; }
@@ -94,13 +113,13 @@
   <p class="kicker">The future of professional services</p>
   <h1>From Hours to Outcomes: How AI Is Reshaping the Way Consulting Is Priced</h1>
   <p class="dek">The billable hour is giving way to pricing built around results, and the enterprise software behind that work is shifting from per-user licenses to usage.</p>
-  <div class="meta">Article &nbsp;|&nbsp; 8-minute read</div>
+  <div class="meta">Article &nbsp;|&nbsp; 10-minute read</div>
 
   <p class="lead">For most of its history, professional services has measured value in time. Clients bought a team's hours, and a rate card set what those hours cost. The model was simple, easy to audit and well suited to work where effort and output rose together.</p>
 
   <p>Generative AI is changing that relationship. When research, analysis, drafting and synthesis take a fraction of the time they used to, the hours spent no longer reflect the value delivered. Leaders now need to decide how value should be defined, measured and shared.</p>
 
-  <p>The shift is happening in six areas.</p>
+  <p>The shift is happening in seven areas.</p>
 
   <h2>1. What clients buy: from effort to outcomes</h2>
   <p>Consulting pricing is moving along a spectrum, and each step ties fees more closely to results.</p>
@@ -159,20 +178,21 @@
   <h2>6. The software side: how enterprise platforms are pricing AI</h2>
   <p>The pricing shift is not limited to professional services. The enterprise software that clients run their businesses on, including the large ERP platforms, is going through the same change. It affects what clients budget for and what advisors need to help them plan.</p>
   <p>Traditional software was priced per user for two reasons. Value came from people using it, and the cost of serving each customer was largely fixed. AI changes both. Early AI features assisted users, so per-user pricing still made sense. Now AI agents increasingly carry out work themselves: processing invoices, closing purchase orders, running a financial close overnight. Value tracks how much work the AI performs, not how many people have access. And every AI action uses computing power, so the vendor's cost rises and falls with use. Pricing is following value and cost, and both now scale with usage.</p>
-  <p>Vendors are still refining their models, and several have revised their AI pricing more than once. A common pattern is emerging, though, built from the seven building blocks below.</p>
+  <p>Vendors are still refining their models, and several have revised their AI pricing more than once. A common pattern is emerging, though, built from the eight building blocks below.</p>
 
   <div class="exhibit">
-    <p class="exhibit-label">Exhibit 3: Seven building blocks of AI pricing in enterprise software</p>
+    <p class="exhibit-label">Exhibit 3: Eight building blocks of AI pricing in enterprise software</p>
     <table class="models">
       <thead><tr><th>Model</th><th>How it works</th><th>What it means for an ERP client</th></tr></thead>
       <tbody>
         <tr><td>Included baseline AI</td><td>Everyday AI, such as assistants and embedded recommendations, comes with the core subscription at no extra charge.</td><td>Basic AI becomes a standard expectation, like search. Clients should not pay separately for it.</td></tr>
         <tr><td>Prepaid credit pool</td><td>The client buys a pool of credits up front and spends them across many AI capabilities. Trial allotments let clients try before they commit.</td><td>One budget line and flexibility between use cases. Unused credits can expire, so adoption has to be planned.</td></tr>
+        <tr><td>Pay per token (metered)</td><td>The client is billed for the text a model reads and writes. Prices vary widely with model capability.</td><td>Closest to the vendor's own cost, so it moves with usage and model choice. Agent workflows multiply it, which makes budgets hard to forecast.</td></tr>
         <tr><td>Pay per action</td><td>Each task an agent executes uses credits. Complex reasoning costs more than routine, structured tasks.</td><td>Cost follows the work done. Routine automation is inexpensive, and advanced analysis is priced higher.</td></tr>
         <tr><td>Pay per record or request</td><td>Non-agent features are billed per document processed, record indexed or request made. For example, loading data may be charged while querying it is free.</td><td>Cost scales with business volume, not with how many people use the feature.</td></tr>
         <tr><td>Free to build, pay to run</td><td>Designing and testing custom agents is free. Charges begin when they run in production, often after a promotional free period.</td><td>Low-risk experimentation, but the budget for production use has to be ready before pilots scale.</td></tr>
         <tr><td>Seat-based exception</td><td>Per-user fees remain only where value is tied to an individual's productivity, such as a tool for consultants or developers.</td><td>Seats shrink to a few role-specific tools. Most AI is no longer priced per head.</td></tr>
-        <tr><td>Outcome-based (emerging)</td><td>The client pays for a business result, such as support tickets resolved without human involvement.</td><td>Still early, because it needs standard, agreed ways to measure outcomes.</td></tr>
+        <tr><td>Outcome-based (emerging)</td><td>The client pays for a business result, such as support tickets resolved without human involvement.</td><td>Still early. It needs standard, agreed ways to measure outcomes, and it moves delivery risk from the client to the vendor.</td></tr>
       </tbody>
     </table>
     <p class="exhibit-note">Illustrative summary of common patterns across enterprise software vendors. Terms vary by vendor and contract.</p>
@@ -193,6 +213,62 @@
 
   <p class="pullquote">In the AI era, both software and services are priced on the work done, not on the number of people involved.</p>
 
+  <h2>7. Under the hood: tokens, the new unit of AI cost</h2>
+  <p>Behind every AI price sits a unit of consumption called a token, a small piece of text that a model reads or writes. Vendors are billed for both: the tokens in the request, including the prompt and any business data supplied as context, and the tokens in the answer or the actions the model takes. Much of the pricing described above is, underneath, a way of packaging tokens into something a buyer can plan around, such as credits, actions or requests.</p>
+  <p>In a simple chat, token use is modest. In an agentic workflow, an agent searches internal systems, drafts, checks its own work and loops through many reasoning steps, and every step uses more tokens. Research from one global consultancy found that a single agent uses about four times as many tokens as a chatbot user, and multi-agent applications about fifteen times as many.</p>
+
+  <h3>Cheaper per unit, larger in total</h3>
+  <p>The price per token is falling as models compete and lower-cost open-weight models spread. Total spend does not necessarily follow, because usage grows faster than prices fall. One model-routing platform reported that average token prices fell 83% in 2026 while usage rose 44-fold and customer spend rose 7.6-fold. This is the same pattern as section 4: cheaper units and larger bills can go together, as long as the added usage produces more value.</p>
+
+  <div class="exhibit">
+    <p class="exhibit-label">Exhibit 4: Why AI costs behave differently (reported figures)</p>
+    <div class="panels">
+      <div class="panel">
+        <p class="panel-title">Tokens used, relative to a chatbot user</p>
+        <div class="bar-row"><span class="bar-label">Chatbot user</span><span class="bar-track"><span class="bar" style="width:6.7%"></span></span><span class="bar-val">1x</span></div>
+        <div class="bar-row"><span class="bar-label">Single agent</span><span class="bar-track"><span class="bar" style="width:26.7%"></span></span><span class="bar-val">4x</span></div>
+        <div class="bar-row"><span class="bar-label">Multi-agent app</span><span class="bar-track"><span class="bar" style="width:100%"></span></span><span class="bar-val">15x</span></div>
+      </div>
+      <div class="panel">
+        <p class="panel-title">One model-routing platform, 2026</p>
+        <div class="stat-row"><span class="stat-num">-83%</span><span class="stat-text">average price per token</span></div>
+        <div class="stat-row"><span class="stat-num">44x</span><span class="stat-text">growth in token usage</span></div>
+        <div class="stat-row"><span class="stat-num">7.6x</span><span class="stat-text">growth in customer spend</span></div>
+      </div>
+    </div>
+    <p class="exhibit-note">Source: Investor's Business Daily, "Tokens Emerge As Critical Factor In AI Megatrend" (Industry Snapshot), citing research from a global consultancy (token multiples) and a model-routing platform (price, usage and spend). Figures as reported, not independently verified.</p>
+  </div>
+
+  <h3>How enterprises are managing the cost</h3>
+  <p>For finance leaders used to fixed annual licenses, variable billing can exceed a quarterly budget without warning. Four practices are emerging:</p>
+  <ul>
+    <li><strong>Usage caps.</strong> Some large companies have put limits on employee AI usage while they learn what drives consumption.</li>
+    <li><strong>Internal AI gateways.</strong> Some large banks route every AI request through a central gateway that meters it, giving finance a single view of consumption.</li>
+    <li><strong>Model routing.</strong> Routine tasks go to lower-cost models, and premium models are reserved for complex reasoning. The most capable models can cost several times as much as midrange ones.</li>
+    <li><strong>Multi-model strategies.</strong> Using several providers, including open-weight models, limits lock-in and keeps any one provider from setting the price.</li>
+  </ul>
+  <p>Routing has limits. Complex agentic workflows still depend on premium models, and smart routing cannot stop a poorly designed agent from using millions of tokens it does not need. Efficient design matters as much as the price per token. For perspective, one cloud-cost specialist estimates that tokens are still under 5% of a typical corporate IT budget, so the planning discipline is being built early.</p>
+
+  <h3>Is the token the right unit?</h3>
+  <p>A token measures effort, not value. Some industry leaders argue that billing should move away from tokens toward the work an AI completes. It helps to see this as a ladder, and it mirrors the one in section 1: tokens (what the model consumed), actions (what the AI did), tasks (what was completed) and outcomes (what the business gained).</p>
+
+  <div class="exhibit">
+    <p class="exhibit-label">Exhibit 5: The pricing unit is climbing the value ladder</p>
+    <div class="ladder">
+      <div class="step s1"><strong>Tokens</strong>What the model consumed</div>
+      <div class="step s2"><strong>Actions</strong>What the AI did</div>
+      <div class="step s3"><strong>Tasks</strong>What was completed</div>
+      <div class="step s4"><strong>Outcomes</strong>What the business gained</div>
+    </div>
+    <div class="ladder-axis"><span>Paying for effort</span><span>Paying for results</span></div>
+    <p class="exhibit-note">The same movement from effort to results seen in consulting pricing (Exhibit 1).</p>
+  </div>
+
+  <p>Each step up gives the buyer more predictability and ties the price closer to value, but it asks more of the vendor. One industry analyst observed that outcome-based pricing shifts business risk from the enterprise to the vendor, which then has to judge which tasks and results it can reliably deliver. In effect, vendors would be backing their clients' business models. That is why adoption is gradual: buyer and seller first need a shared, verifiable definition of what counts as a completed task or a delivered outcome.</p>
+
+  <h3>What this means for consulting firms</h3>
+  <p>The same logic applies to firms that sell fixed-fee or outcome-based engagements. Once the price is set by the result, AI consumption is a cost that the firm engineers instead of passing through. Firms that track AI cost per deliverable, route routine work to lower-cost models and design efficient agents will have the room to price results with confidence.</p>
+
   <h2>What this asks of firms</h2>
   <ul>
     <li><strong>Precise scoping.</strong> Pricing an outcome well depends on understanding the work in detail: its parts, its risks, and the mix of human and AI effort it requires.</li>
@@ -210,6 +286,7 @@
       <li>Which client segments do we underserve today that AI-enabled offerings would let us serve well?</li>
       <li>Do we know how many transactions our core processes handle each year, and which are candidates for AI agents?</li>
       <li>Who will own our AI consumption budget and track the return on it?</li>
+      <li>Which tasks could move to lower-cost models without losing quality, and who governs that choice?</li>
       <li>How should our talent model change as routine work shifts to AI?</li>
       <li>How do we explain this change to clients in a way that strengthens trust?</li>
     </ol>
